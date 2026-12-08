@@ -21,7 +21,7 @@ User guides for the LiquidSpace workplace platform, with shared LiquidSpace bran
 2. Rebuild the search index:
 
    ```bash
-   node docs/user-guide/build.cjs
+   node build.cjs
    ```
 
 3. Publish the folder (see below).
@@ -29,7 +29,7 @@ User guides for the LiquidSpace workplace platform, with shared LiquidSpace bran
 To confirm the index is current, for example before publishing or in CI, run:
 
 ```bash
-node docs/user-guide/build.cjs --check
+node build.cjs --check
 ```
 
 It exits with an error if any guide changed since the last build.
@@ -47,7 +47,7 @@ It exits with an error if any guide changed since the last build.
 - **Refresh the screen images** after a guide's screens change, or after adding a `shots` entry:
 
   ```bash
-  node docs/user-guide/capture.cjs
+  node capture.cjs
   ```
 
   Each shot names a guide and a screen (`stage` is the screen's `id` or `data-scr` in the guide). Needs Google Chrome and Python 3 with Pillow. The build warns if an image is missing.
@@ -63,7 +63,7 @@ Every page title, section (`h2`), topic (`h3`/`h4`), FAQ question (`<details><su
 The guides need this folder, because the header, footer and search load from `assets/`. To email one guide on its own, export self-contained copies:
 
 ```bash
-node docs/user-guide/build.cjs --standalone
+node build.cjs --standalone
 ```
 
 Copies with everything inlined are written to `dist/standalone/` (ignored by git).
@@ -73,11 +73,24 @@ Copies with everything inlined are written to `dist/standalone/` (ignored by git
 Open the files through a local server rather than double-clicking them, so the shared assets load. For example:
 
 ```bash
-npx serve docs/user-guide
+npx serve .
 ```
 
 (This is the "Product Guides" entry in `.claude/launch.json`.)
 
 ## Publishing
 
-Publish the whole folder as one artifact: `index.html`, the guides and `assets/` (including `assets/shots/`). Links between guides and search then work everywhere. Always rebuild before publishing.
+The site is published two ways. Both use the same files, so they stay in step.
+
+**Website (Vercel).** This repo is connected to a Vercel project. Every push to `main` deploys it:
+
+1. Edit, then rebuild: `node build.cjs` (and `node capture.cjs` if screens changed).
+2. Commit and push.
+
+Vercel runs `node build.cjs --check` (see `vercel.json`), so a deploy fails if you forgot to rebuild the search index. There's nothing to install: the site is static files.
+
+**claude.ai artifact.** To share inside claude.ai, publish the whole folder as one artifact: `index.html`, the guides and `assets/` (including `assets/shots/`). Links between guides and search work there too.
+
+### Walkthrough films
+
+The "Watch the walkthrough" links come from `guides.json` → `products[].video`. They currently point to the films on claude.ai, which only people with access can open. For a public site, export each film as an MP4 (Export on the film's page), put it in `assets/films/`, and change `video` to `assets/films/<name>.mp4`.
