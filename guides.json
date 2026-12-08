@@ -89,7 +89,7 @@
       "name": "Workplace Manager",
       "side": "Workplace Operations",
       "headline": "Run your flexible workspace program and see how it's used.",
-      "summary": "Decide who can book, where and how much they can spend, team by team. Then see adoption, engagement, spend and reviews, with every figure explained and an AI assistant to answer questions.",
+      "summary": "Decide who can book, where and how much they can spend, team by team. Then see adoption, engagement, spend and reviews, with every figure explained.",
       "highlights": [
         [
           "Dashboard, explained",
@@ -104,8 +104,8 @@
           "Steer people to your HQ and preferred spaces, and choose which brands they see."
         ],
         [
-          "Ask about your data",
-          "An AI assistant that sums up the program and answers questions in plain language."
+          "Integrations",
+          "Single sign-on, HR and desk-booking systems, Slack and Teams, and a Data API for your BI tools."
         ]
       ],
       "guides": [
@@ -126,9 +126,9 @@
         },
         {
           "guide": "wm",
-          "stage": "askStage",
-          "name": "wm-ask",
-          "label": "Ask about your data"
+          "stage": "teamsStage",
+          "name": "wm-teams",
+          "label": "Teams"
         }
       ],
       "video": "https://claude.ai/artifact/LqVqQiwhSqjyS1J97dB5Mr"

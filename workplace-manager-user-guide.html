@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Workplace Manager User Guide</title>
-<meta name="claude:search" content="A user guide for LiquidSpace Workplace Manager. It explains the dashboard and how every figure is calculated, teams, invites, permissions and budgets, HQ and preferred locations, reservations, searches and reviews, setup, SSO, branding and asking questions of your data, with recreated product screens, a clickable tour and animated walkthroughs. Also known as a help center, product manual or how-to guide.">
+<meta name="claude:search" content="A user guide for LiquidSpace Workplace Manager. It explains the dashboard and how every figure is calculated, teams, invites, permissions and budgets, HQ and preferred locations, reservations, searches and reviews, setup, SSO, branding and integrations, with recreated product screens, a clickable tour and animated walkthroughs. Also known as a help center, product manual or how-to guide.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
@@ -228,15 +228,6 @@ footer{padding:28px max(5vw,16px);color:var(--soft);font-size:14px}
 .ui .lg i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
 .ui .kv{display:grid;grid-template-columns:130px minmax(0,1fr);gap:6px 12px;font-size:12.5px}
 .ui .kv span:nth-child(odd){color:#6b7280}
-.ui .ask{position:absolute;right:22px;bottom:18px;z-index:6;background:#005b94;color:#fff;border-radius:999px;padding:9px 15px;font-weight:600;font-size:12.5px;box-shadow:0 6px 18px rgba(0,91,148,.35)}
-.ui .da{position:absolute;z-index:9;width:340px;background:#fff;border:1px solid #e5e7eb;border-radius:14px;box-shadow:0 14px 40px rgba(15,42,61,.25);overflow:hidden}
-.ui .da .dh{background:#005b94;color:#fff;padding:9px 12px;font-weight:600;font-size:12.5px;display:flex;justify-content:space-between}
-.ui .da .msg{margin:10px 12px;padding:10px 12px;border-radius:12px;font-size:12px;line-height:1.45}
-.ui .da .msg.a{background:#f3f6f9;margin-right:30px}
-.ui .da .msg.u{background:#005b94;color:#fff;margin-left:70px}
-.ui .da .sug{margin:4px 12px;border:1px solid #e5e7eb;border-radius:9px;padding:6px 10px;font-size:11.5px;color:#374151}
-.ui .da .sug.on{border-color:#005b94;background:#eaf3fb}
-.ui .da .in{margin:10px 12px 12px;border:1px solid #d1d5db;border-radius:9px;padding:7px 10px;font-size:12px;color:#9ca3af}
 .ui .rel{display:flex;justify-content:space-between;gap:10px}
 .ui .rel b{font-size:13.5px;display:block}
 .ui .rel span{font-size:12px;color:#6b7280}
@@ -265,7 +256,7 @@ footer{padding:28px max(5vw,16px);color:var(--soft);font-size:14px}
   </div>
 </header>
 <nav class="toc" aria-label="Sections"><div class="wrap">
-  <a href="#start">Getting started</a><a href="#dashboard">Dashboard</a><a href="#figures">How figures work</a><a href="#teams">Teams</a><a href="#permissions">Permissions and budgets</a><a href="#locations">Locations</a><a href="#activity">Activity</a><a href="#setup">Setup</a><a href="#branding">Branding</a><a href="#integrations">Integrations</a><a href="#ask">Ask about your data</a><a href="#connections">Other products</a><a href="#watch">Watch</a><a href="#faq">FAQ</a><a href="#glossary">Glossary</a>
+  <a href="#start">Getting started</a><a href="#dashboard">Dashboard</a><a href="#figures">How figures work</a><a href="#teams">Teams</a><a href="#permissions">Permissions and budgets</a><a href="#locations">Locations</a><a href="#activity">Activity</a><a href="#setup">Setup</a><a href="#branding">Branding</a><a href="#integrations">Integrations</a><a href="#connections">Other products</a><a href="#watch">Watch</a><a href="#faq">FAQ</a><a href="#glossary">Glossary</a>
 </div></nav>
 
 <section class="band sec" id="start"><div class="wrap split">
@@ -580,21 +571,6 @@ footer{padding:28px max(5vw,16px);color:var(--soft);font-size:14px}
   <div class="tip">The integrations listed are the most common ones, not the only ones. If your company uses a different system in any of these categories, ask LiquidSpace: most can be connected.</div>
 </div></section>
 
-<section class="band sec" id="ask"><div class="wrap split wide">
-  <div class="txt">
-    <h2>Ask about your data</h2>
-    <p>Choose <b>Ask about this data</b> at the bottom right of the Dashboard. An AI assistant opens with a short summary of the program, then answers questions in plain language, using the same figures as the Dashboard.</p>
-    <ol class="steps">
-      <li>Read the summary: adoption, the biggest markets, cost per reservation and which teams lead or lag.</li>
-      <li>Choose a suggested question, or type your own in <b>Ask a question…</b>.</li>
-      <li>Drag the panel by its header to move it, or minimise it to keep working.</li>
-    </ol>
-    <h3 id="ask-examples">Good questions to ask</h3>
-    <div class="chips"><span class="chip">Which market has the highest spend?</span><span class="chip">Which team has the lowest adoption?</span><span class="chip">What is the peak booking day?</span><span class="chip">Why is cost per reservation going up?</span><span class="chip">Which space types are booked most?</span></div>
-    <div class="tip">Answers are drawn from your data for the filters you've set. Check any figure you plan to quote against the card or table it comes from.</div>
-  </div>
-  <div class="stage" id="askStage" data-scr="ask" data-w="1240" data-h="900"></div>
-</div></section>
 
 <section class="band sec" id="connections"><div class="wrap">
   <h2>How it fits with the other products</h2>
@@ -639,7 +615,6 @@ footer{padding:28px max(5vw,16px);color:var(--soft);font-size:14px}
   <details><summary>Who can see and change these settings?</summary><p>Admins listed under Setup, Admins can manage everything. A team's own admins and owner, set on the team's General tab, look after that team.</p></details>
   <details><summary>Why don't the team counts on Teams match Adoption?</summary><p>Teams counts everyone on the team, including people who haven't joined. Adoption shows joined against invited for the period and filters you've chosen, and leaves out admin-only teams and Domain Unassigned.</p></details>
   <details><summary>How do I get the data into our own reports?</summary><p>Use Download CSV or Excel on any Activity page. Large exports appear on the Reports tab when they're ready. For an automatic feed, ask LiquidSpace for an API client and assign it under Setup, Integrations.</p></details>
-  <details><summary>Can I trust the AI's answers?</summary><p>It answers from the same data as the Dashboard, for the filters you've set. It can still misread a question, so check any figure you plan to share against the Dashboard.</p></details>
   <details><summary>Who changes our account details or LiquidSpace contacts?</summary><p>LiquidSpace. Your account team set up the enterprise account and can update it. Contact your account manager.</p></details>
 </div></section>
 
@@ -761,8 +736,7 @@ const perfTable=(m,o={})=>{const T={adoption:['Team adoption','Invitations accep
  if(m==='spend')tb=`<thead><tr><th style="padding-left:20px" rowspan="2">Team</th><th colspan="2" style="text-align:center;border-left:1px solid #eef0f3">OnDemand</th><th colspan="2" style="text-align:center;border-left:1px solid #eef0f3">Dedicated</th><th colspan="2" style="text-align:center;border-left:1px solid #eef0f3">Total</th></tr><tr>${['Count','Spend','Count','Spend','Count','Spend'].map((h,i)=>`<th style="${i%2?'':'border-left:1px solid #eef0f3'}">${h}</th>`).join('')}</tr></thead><tbody>${SPEND.map(r=>`<tr><td style="padding-left:20px;font-weight:600">${o.cur&&r[0]==='Engineering'?'<span style="display:inline-grid;place-items:center;width:16px;height:16px;border-radius:4px;border:1px solid #005b94;color:#005b94;font-size:12px;line-height:1;margin:0 6px 0 -22px;background:#eaf3fb" data-t="curPlus">'+(o.cur===2?'−':'+')+'</span>':''}${r[0]}</td><td style="border-left:1px solid #f0f2f5">${fmt(r[1])}</td><td>${usd(r[2])}</td><td style="border-left:1px solid #f0f2f5">${r[3]}</td><td>${usd(r[4])}</td><td style="border-left:1px solid #f0f2f5">${fmt(r[1]+r[3])}</td><td style="font-weight:600">${usd(r[2]+r[4])}</td></tr>${o.cur===2&&r[0]==='Engineering'?CUR.map(c=>{const f=v=>c[5]+fmt(v);return `<tr style="background:#f8fbfe;font-size:12px;color:#4b5b6b"><td style="padding-left:36px">${c[0]}${c[0]==='EUR'?' <span class="muted" style="font-size:11px">(≈ $5,200)</span>':''}</td><td style="border-left:1px solid #f0f2f5">${fmt(c[1])}</td><td>${f(c[2])}</td><td style="border-left:1px solid #f0f2f5">${c[3]}</td><td>${f(c[4])}</td><td style="border-left:1px solid #f0f2f5">${fmt(c[1]+c[3])}</td><td>${f(c[2]+c[4])}</td></tr>`}).join(''):''}`).join('')}<tr class="tot"><td style="padding-left:20px">Total</td><td>${fmt(ODC)}</td><td>${usd(ODS)}</td><td>${DC}</td><td>${usd(DS)}</td><td>${fmt(RES)}</td><td>${usd(TOT)}</td></tr></tbody>`;
  if(m==='reviews')tb=`<thead><tr><th style="padding-left:20px">Name</th><th>Team</th><th>Date</th><th>Rating</th><th>Comments</th></tr></thead><tbody>${DREV.map(r=>`<tr><td style="padding-left:20px;font-weight:600">${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${stars(r[3])}</td><td style="color:${r[4]?'#374151':'#9ca3af'}">${r[4]||'—'}</td></tr>`).join('')}</tbody>`;
  return `<div class="card" style="padding:0;margin-top:14px;overflow:hidden" data-t="perfTable"><div style="padding:16px 20px 4px">${chead(T[0],T[1],tblTools)}</div><table>${tb}</table></div>`};
-const askBtn=`<div class="ask" data-t="askBtn">✦ Ask about this data</div>`;
-const dashTop=(m='adoption',over='')=>shell('dash',`${dashHead()}<div class="pg">${ovCards()}${perfCards(m)}${perfTable(m)}</div>`,askBtn+over);
+const dashTop=(m='adoption',over='')=>shell('dash',`${dashHead()}<div class="pg">${ovCards()}${perfCards(m)}${perfTable(m)}</div>`,over);
 const trendsCard=(k='adoption')=>{const v=k==='adoption'?ADOP:k==='engagement'?ENG:MSPEND.map(s=>+(s/1000).toFixed(1));const sp=k==='spend',u=sp?'K':'%',p=sp?'$':'';const avg=(v.reduce((a,b)=>a+b,0)/v.length).toFixed(1),pk=Math.max(...v).toFixed(1),gr=((v[11]-v[0])/v[0]*100).toFixed(1),ld=(v[11]-v[10]).toFixed(1);
  return card(`${chead('Trends over time',`Historical performance across key KPIs · <b style="display:inline;font-size:12px;color:#15803d">+${p}${ld}${u} latest month</b>`,`<span data-t="trendSeg">${seg(['Adoption','Engagement','Spend'],k[0].toUpperCase()+k.slice(1),'tr-','seg2')}</span> ${seg(['12 months','6 months','3 months'],'12 months','tp-','seg2')}`)}
  ${area(v,{w:960,h:200,min:sp?30:50,max:sp?50:100,ticks:sp?[30,35,40,45,50]:[50,60,70,80,90,100],f:t=>sp?`$${t}K`:`${t}%`})}
@@ -777,7 +751,7 @@ const weekCard=()=>card(`${chead('Weekly usage','Peak day Tuesday (62) · Last 3
 const spaceCard=()=>card(`${chead('Space type usage','Reservations by space type · Past 90 days')}${STYPES.map(s=>`<div style="margin:9px 0"><div style="display:flex;justify-content:space-between;font-size:12.5px;margin-bottom:5px"><b style="font-weight:500">${s[0]}</b><span class="muted">${s[2]} bookings · <b style="color:#0f2a3d">${s[1]}%</b></span></div>${pb(s[1]/.38)}</div>`).join('')}`);
 const gatherCard=()=>{let a=0;const g=GATHER.map(x=>{const s=`${x[2]} ${a}% ${a+x[1]}%`;a+=x[1];return s}).join(',');return card(`${chead('Gathering type','Share of reservations by group size · Past 90 days','<span class="bd b">Avg 2.8 people</span>')}<div style="display:flex;gap:22px;align-items:center"><div style="width:150px;height:150px;border-radius:50%;background:conic-gradient(${g});display:grid;place-items:center;flex:none"><div style="width:100px;height:100px;border-radius:50%;background:#fff;display:grid;place-items:center;text-align:center"><div><b style="font-size:20px">58%</b><div class="muted">Individual</div></div></div></div><div style="flex:1">${GATHER.map(x=>`<div style="display:flex;justify-content:space-between;padding:6px 0;font-size:12.5px"><span><i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:${x[2]};margin-right:7px"></i>${x[0]}</span><b>${x[1]}%</b></div>`).join('')}</div></div>`)};
 const related=()=>`<div class="sl" style="margin-top:18px">Related tools</div><div class="g3">${[['Scenario Modeler','Model future portfolio configurations by business unit.'],['License Tracker','Every lease and license, and every decision date, in one place.'],['Data API','Export workplace usage and spend data into your own systems.']].map(r=>card(`<div class="rel"><div><b>${r[0]}</b><span>${r[1]}</span></div><span style="color:#9ca3af">→</span></div>`,'padding:14px 16px')).join('')}</div>`;
-const dashScroll=(inner,over='')=>shell('dash',`<div class="pg">${inner}</div>`,askBtn+over);
+const dashScroll=(inner,over='')=>shell('dash',`<div class="pg">${inner}</div>`,over);
 const DASH={
  'Adoption':()=>dashScroll(perfCards('adoption',1)+perfTable('adoption')),
  'Engagement':()=>dashScroll(perfCards('engagement',1)+perfTable('engagement')),
@@ -790,11 +764,6 @@ const DASH={
  'Usage patterns':()=>dashScroll(`<div class="sl">Usage patterns</div><div class="g2">${statusCard()}${weekCard()}</div><div class="g2" style="margin-top:14px">${spaceCard()}${gatherCard()}</div>`)
 };
 
-/* ───── Ask about this data ───── */
-const SUMMARY=`Adoption reached 84% across ${fmt(INV)} invited employees, up from 70% a year ago. Total spend of $508K is led by Chicago ($71K, 14%) and New York ($61K, 12%). Average cost per reservation is $${CPR}. Tuesday is the busiest day. Legal &amp; Compliance leads adoption at 93.2%; Finance &amp; Risk trails at 73.4%.`;
-const ANSWER='Finance &amp; Risk has the lowest adoption at 73.4%: 94 of 128 invited people have joined. Legal &amp; Compliance is highest at 93.2%. Resending invites to Finance &amp; Risk is the quickest way to close the gap.';
-const QS=['Which market has the highest spend?','Which team has the lowest adoption?','What is the peak booking day?'];
-const daPanel=(o={})=>`<div class="da" style="right:22px;bottom:18px" data-t="daPanel"><div class="dh"><span>✦ Data Assistant</span><span>˅ ✕</span></div><div class="msg a">${SUMMARY}</div>${o.q?`<div class="msg u" data-t="daQ">${QS[1]}</div>${o.a?`<div class="msg a" data-t="daA">${ANSWER}</div>`:'<div class="msg a" style="width:60px">•••</div>'}`:QS.map((q,i)=>`<div class="sug ${o.hi===i?'on':''}" data-t="sug${i}">${q}</div>`).join('')}<div class="in" data-t="daIn">Ask a question…</div></div>`;
 
 /* ───── teams ───── */
 const TLIST=[['Workplace Admins',4],['Northwind General',640],['Engineering',312],['Finance & Risk',128],['Legal & Compliance',44],['People & Culture',96],['Sales',160],['Domain Unassigned',0]];
@@ -937,8 +906,7 @@ const BRAND_G={
 
 /* ───── static screens ───── */
 const SCR={
- nav:()=>`<div class="ui" style="width:560px;height:100%;display:grid;grid-template-columns:220px 1fr"><div class="side" style="padding:12px 10px">${sideNav('dash')}</div><div style="padding:24px 20px;background:#fff"><div class="bc" style="font-size:10px;font-weight:700;letter-spacing:.06em;color:#005b94">WORKPLACE MANAGER</div><b style="font-size:24px;display:block">Dashboard</b><p style="font-size:12.5px;color:#6b7280;margin:4px 0 16px">Adoption, engagement and spend across your flex workplace portfolio.</p>${['Active team members · '+fmt(ACT),'Total reservations · '+fmt(RES),'Cost per reservation · $'+CPR,'Active venues · 286'].map(t=>`<div class="card" style="padding:10px 12px;margin-bottom:8px;font-size:12.5px">${t}</div>`).join('')}</div></div>`,
- ask:()=>dashTop('adoption',daPanel({q:1,a:1}))
+ nav:()=>`<div class="ui" style="width:560px;height:100%;display:grid;grid-template-columns:220px 1fr"><div class="side" style="padding:12px 10px">${sideNav('dash')}</div><div style="padding:24px 20px;background:#fff"><div class="bc" style="font-size:10px;font-weight:700;letter-spacing:.06em;color:#005b94">WORKPLACE MANAGER</div><b style="font-size:24px;display:block">Dashboard</b><p style="font-size:12.5px;color:#6b7280;margin:4px 0 16px">Adoption, engagement and spend across your flex workplace portfolio.</p>${['Active team members · '+fmt(ACT),'Total reservations · '+fmt(RES),'Cost per reservation · $'+CPR,'Active venues · 286'].map(t=>`<div class="card" style="padding:10px 12px;margin-bottom:8px;font-size:12.5px">${t}</div>`).join('')}</div></div>`
 };
 
 /* ───── stage scaling ───── */
@@ -951,7 +919,7 @@ const posOf=(st,t)=>{const el=st.querySelector(`[data-t="${t}"]`);if(!el)return 
 /* ───── hero tour ───── */
 const hero=document.getElementById('heroStage');
 mount(hero,dashTop('adoption'));
-const TOUR=[['nav-dash','Workplace Manager menu','Dashboard, Teams, Locations, Activity (reservations, searches, reviews), Setup and Branding.'],['flt','Filters','Region, Team and Period. Every card and table on the page follows them.'],['ov','Portfolio overview','Active team members, total reservations, cost per reservation and active venues.'],['mc-adoption','Adoption','People who joined out of everyone invited. Selected, so the table shows adoption by team.'],['mc-engagement','Engagement','People who booked in the last 12 months out of everyone who joined.'],['mc-spend','Spend','On-demand plus dedicated spend, the top market\'s share and cost per reservation.'],['filterTeams','Team table','The selected measure, team by team, with a total. Filter teams or show more per page.'],['askBtn','Ask about this data','An AI assistant that summarises the program and answers questions about it.']];
+const TOUR=[['nav-dash','Workplace Manager menu','Dashboard, Teams, Locations, Activity (reservations, searches, reviews), Setup and Branding.'],['flt','Filters','Region, Team and Period. Every card and table on the page follows them.'],['ov','Portfolio overview','Active team members, total reservations, cost per reservation and active venues.'],['mc-adoption','Adoption','People who joined out of everyone invited. Selected, so the table shows adoption by team.'],['mc-engagement','Engagement','People who booked in the last 12 months out of everyone who joined.'],['mc-spend','Spend','On-demand plus dedicated spend, the top market\'s share and cost per reservation.'],['filterTeams','Team table','The selected measure, team by team, with a total. Filter teams or show more per page.']];
 const tt=document.getElementById('tourTxt');
 const placeHots=()=>{hero.querySelectorAll('.hot').forEach(h=>h.remove());TOUR.forEach((t,i)=>{const p=posOf(hero,t[0]);if(!p)return;const b=document.createElement('button');b.type='button';b.className='hot';b.textContent=i+1;b.setAttribute('aria-label',`${i+1}: ${t[1]}`);b.setAttribute('aria-pressed','false');b.style.left=(p.x*hero._s)+'px';b.style.top=(p.y*hero._s)+'px';b.addEventListener('click',()=>{hero.querySelectorAll('.hot').forEach(h=>h.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');tt.innerHTML=`<span class="n">${i+1}</span><b></b><span></span>`;tt.querySelector('b').textContent=t[1];tt.querySelectorAll('span')[1].textContent=t[2]});hero.appendChild(b)})};
 const heroRO=new ResizeObserver(()=>{fit(hero);placeHots()});heroRO.observe(hero);
@@ -1004,14 +972,7 @@ const DEMOS={
   {s:()=>resPage({over:modal(380,70,660,profile('Profile'))}),at:'profBudget',c:'See their spend this month against budget.',noClick:1},
   {s:()=>resPage({over:modal(380,70,660,profile('Profile'))}),at:'pt-Activity',c:'Activity lists their reservations and events.'},
   {s:()=>resPage({over:modal(380,70,660,profile('Activity'))}),at:'pt-Permissions',c:'Permissions holds their team, access and personal budget.'},
-  {s:()=>resPage({over:modal(380,70,660,profile('Permissions'))}),at:'pt-Permissions',c:'Change them here when one person needs an exception.',noClick:1}],
- 'Ask about your data':[
-  {s:()=>dashTop(),at:'askBtn',c:'On the Dashboard, choose Ask about this data.'},
-  {s:()=>dashTop('adoption',daPanel()),at:'daPanel',c:'The assistant opens with a summary of the program.',noClick:1},
-  {s:()=>dashTop('adoption',daPanel({hi:1})),at:'sug1',c:'Choose a suggested question, or type your own.'},
-  {s:()=>dashTop('adoption',daPanel({q:1})),at:'daQ',c:'It works out the answer from your data…',noClick:1},
-  {s:()=>dashTop('adoption',daPanel({q:1,a:1})),at:'daA',c:'…and answers in plain language.',noClick:1},
-  {s:()=>dashTop('adoption',daPanel({q:1,a:1})),at:'mc-adoption',c:'Check the figure against the Adoption table before you share it.',noClick:1}],
+  {s:()=>resPage({over:modal(380,70,660,profile('Permissions'))}),at:'pt-Permissions',c:'Change them here when one person needs an exception.',noClick:1} ],
  'Brand the portal':[
   {s:()=>BRAND_G.General(),at:'nav-brand',c:'Open Branding.',noClick:1},
   {s:()=>portalScr(),at:'bt-Portal',c:'On the Portal tab, check the URL and edit the FAQ.',noClick:1},
