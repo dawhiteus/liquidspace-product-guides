@@ -51,6 +51,7 @@ For outside readers, the films can be exported as MP4s into `assets/films/` and 
 
 Guides are single self-contained HTML files that follow one house style: recreated product screens in `<div class="stage" id="…" data-w="…" data-h="…">` built by inline JS (`app()`, `fit`/`mount`), numbered hotspot tours (`.hot`, `.tt`), tabbed galleries, a step-by-step demo player, an FAQ in `<details><summary>`, and a glossary. Copy patterns from an existing guide rather than inventing new ones.
 
+- Page styling (colors, type, spacing, buttons, header, footer) follows the **LiquidSpace Website Style Sheet**: https://claude.ai/artifact/RQxuWpKuTtaipgHjorFCtr. Use its tokens (Deep Sea `#00293a`, Ocean Blue `#00609c`, Arctic Blue `#a1ded2`, Sky `#e7eff4`, the neutrals) and its type scale. The recreated product screens (`.ui`) are the exception: they copy the real product, not the website. Dark mode is ours; keep it.
 - Give every h2/h3 section an `id`. Search indexes headings and links to the nearest id.
 - Keep existing ids stable, because other guides and the home page link to them (for example `workplace-manager-user-guide.html#integrations`).
 - Don't add the `ls-guide` meta, `assets/ls-brand.css` or the `search-index.js`/`ls-brand.js` script tags. `build.cjs` adds them.
