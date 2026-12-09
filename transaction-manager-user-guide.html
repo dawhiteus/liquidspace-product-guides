@@ -320,7 +320,7 @@ footer{padding:28px max(5vw,16px);color:var(--soft);font-size:14px}
     </ol>
     <p>Task statuses are <b>Not Started</b>, <b>In Progress</b> and <b>Completed</b>. Changes are recorded on the Timeline.</p>
   </div>
-  <div class="stage" data-scr="workflow" data-w="820" data-h="760"></div>
+  <div class="stage" data-scr="workflow" data-w="820" data-h="880"></div>
 </div></section>
 
 <section class="band sec" id="tasks"><div class="wrap split wide">
@@ -437,7 +437,7 @@ const newReqModal=(v={})=>`<div class="mh">Create New Requirement <span>×</span
  <div class="mf"><span class="btn ghost">Cancel</span><span class="btn" data-t="createReq">Create Requirement</span></div>`;
 const newColModal=(o={})=>`<div class="mh white" style="padding-bottom:4px">New Collection <span>×</span></div><div style="padding:0 20px;color:#6b7280;font-size:12.5px">For ${o.for||'Denver · Northwind Analytics'}</div><div class="mb">
  ${field('Collection name',o.name||'Denver Collection',{t:'colName',f:o.f})}
- <div style="background:#f5f9fd;border:1px solid #dce8f5;border-radius:10px;padding:12px;margin-top:14px;font-size:12.5px;color:#1e3a5f;display:grid;grid-template-columns:22px 1fr;gap:8px"><span style="color:#005b94">⚡</span><span><b>The Create Collection Agent</b> searches LiquidSpace for spaces that match this requirement's location, headcount and workspace type, and builds the collection for you. You can add or remove spaces at any time.</span></div></div>
+ <div style="background:#f5f9fd;border:1px solid #dce8f5;border-radius:10px;padding:12px;margin-top:14px;font-size:12.5px;color:#1e3a5f;display:grid;grid-template-columns:22px 1fr;gap:8px"><span style="color:#005b94">⚡</span><span><b>The Market Sourcing Agent</b> searches LiquidSpace for spaces that match this requirement's location, headcount and workspace type, and builds the collection for you. You can add or remove spaces at any time.</span></div></div>
  <div class="mf" style="justify-content:space-between"><span style="color:#005b94;font-weight:600;font-size:12.5px" data-t="linkExisting">Link an Existing Collection</span><span><span class="btn ghost">Cancel</span> <span class="btn" data-t="createCol">${o.busy?'Creating…':'Create Collection'}</span></span></div>`;
 const linkModal=(v)=>`<div class="mh white" style="padding-bottom:4px">Link a Collection <span>×</span></div><div style="padding:0 20px;color:#6b7280;font-size:12.5px">For Chicago · Northwind Analytics</div><div class="mb"><div style="color:#6b7280;font-size:12.5px">Paste the link to a Collection in LiquidSpace. Its contents aren't changed.</div>${field('Collection URL',v,{ph:'https://liquidspace.com/collections/…',t:'colUrl',f:true})}</div>
  <div class="mf" style="justify-content:space-between"><span style="color:#005b94;font-weight:600;font-size:12.5px">‹ Back</span><span><span class="btn ghost">Cancel</span> <span class="btn" data-t="linkCol">Link Collection</span></span></div>`;
