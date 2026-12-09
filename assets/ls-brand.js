@@ -52,7 +52,7 @@
   const fw = foot.querySelector('.wrap') || foot;
   const fl = document.createElement('div');
   fl.className = 'lsb lsb-foot';
-  fl.innerHTML = `<span class="lsb-logo">${LOGO}</span><span>© ${new Date().getFullYear()} ${esc(B.name)} · ${esc(B.collection)}${B.asOf ? ' · As of ' + esc(B.asOf) : ''}</span>${B.footer ? `<span>${esc(B.footer)}</span>` : ''}${isHome ? '' : '<a href="index.html">All guides</a>'}`;
+  fl.innerHTML = `<span class="lsb-logo">${LOGO}</span><span>© ${new Date().getFullYear()} ${esc(B.name)} · ${esc(B.collection)}${B.asOf ? ' · As of ' + esc(B.asOf) : ''}</span>${B.footer ? `<span>${esc(B.footer)}</span>` : ''}${B.contact ? `<span class="lsb-contact">${esc(B.contact)}</span>` : ''}${isHome ? '' : '<a href="index.html">All guides</a>'}`;
   fw.appendChild(fl);
 
   /* ---- search ---- */

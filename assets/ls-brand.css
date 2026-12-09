@@ -44,5 +44,6 @@
 .lsb-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:10px;padding-top:10px;border-top:1px solid var(--lsb-line);font-size:13px;color:var(--lsb-soft)}
 .lsb-foot .lsb-logo svg{height:16px}
 .lsb-foot a{color:var(--lsb-acc)}
+.lsb-contact{color:var(--lsb-ink,inherit);font-weight:500}
 @media (max-width:760px){.lsb-crumb,.lsb-div,.lsb-all{display:none}.lsb-sbtn{min-width:0}.lsb-sbtn span,.lsb-kbd{display:none}}
 @media print{.lsb-bar,.lsb-fab,.lsb-ov{display:none!important}}

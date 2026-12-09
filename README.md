@@ -36,7 +36,7 @@ It exits with an error if any guide changed since the last build.
 
 ## Common changes
 
-- **Update branding** (logo, collection name, footer line, "as of" date): edit `guides.json` → `brand`, `assets/ls-logo.svg` or `assets/ls-brand.css`, then rebuild.
+- **Update branding** (logo, collection name, footer line, contact line, "as of" date): edit `guides.json` → `brand`, `assets/ls-logo.svg` or `assets/ls-brand.css`, then rebuild.
 - **Add a guide:**
   1. Put the HTML file in this folder.
   2. Add an entry to `guides.json`.
